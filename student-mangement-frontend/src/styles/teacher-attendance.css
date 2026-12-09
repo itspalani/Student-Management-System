@@ -1,0 +1,196 @@
+
+.teacher-attendance-page {
+  width: 100%;
+  padding: 22px;
+  color: #1f2937;
+  font-family: "Inter", sans-serif;
+}
+
+.teacher-attendance-heading {
+  margin-bottom: 22px;
+}
+
+.teacher-attendance-heading h2 {
+  font-size: 23px;
+  margin-bottom: 7px;
+  color: #172554;
+}
+
+.teacher-attendance-heading p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.teacher-attendance-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.teacher-attendance-card h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #172554;
+}
+
+.teacher-attendance-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.teacher-attendance-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.teacher-attendance-field label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.teacher-attendance-field input,
+.teacher-attendance-field select {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #dbe1ea;
+  border-radius: 7px;
+  outline: none;
+  background: #fff;
+  font-size: 13px;
+}
+
+.teacher-attendance-field input:focus,
+.teacher-attendance-field select:focus {
+  border-color: #2563eb;
+}
+
+.teacher-attendance-submit {
+  margin-top: 20px;
+  padding: 11px 20px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.teacher-attendance-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.teacher-attendance-success,
+.teacher-attendance-error {
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.teacher-attendance-success {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.teacher-attendance-error {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.teacher-attendance-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.teacher-attendance-table-heading button {
+  padding: 8px 13px;
+  border: 1px solid #dbe1ea;
+  background: #fff;
+  border-radius: 6px;
+  color: #2563eb;
+}
+
+.teacher-attendance-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.teacher-attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.teacher-attendance-table th,
+.teacher-attendance-table td {
+  padding: 13px;
+  text-align: left;
+  border-bottom: 1px solid #edf1f6;
+  font-size: 13px;
+}
+
+.teacher-attendance-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+}
+
+.teacher-attendance-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.teacher-attendance-status.present {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.teacher-attendance-status.absent {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.teacher-attendance-status.late {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.teacher-attendance-status.half_day {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.teacher-attendance-status.leave {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.teacher-attendance-empty {
+  text-align: center !important;
+  color: #94a3b8;
+  padding: 25px !important;
+}
+
+@media (max-width: 650px) {
+  .teacher-attendance-page {
+    padding: 14px;
+  }
+
+  .teacher-attendance-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teacher-attendance-card {
+    padding: 15px;
+  }
+}

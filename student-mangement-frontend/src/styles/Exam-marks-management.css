@@ -1,0 +1,493 @@
+
+.exam-marks-page {
+  padding: 24px;
+  color: #1f2937;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.exam-marks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.exam-marks-header h2 {
+  margin: 0 0 6px;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.exam-marks-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.exam-marks-add-btn,
+.exam-marks-save-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  padding: 11px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.exam-marks-add-btn:hover,
+.exam-marks-save-btn:hover {
+  background: #1d4ed8;
+}
+
+.exam-marks-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.exam-marks-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px;
+  min-width: 0;
+}
+
+.exam-marks-stat-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+}
+
+.exam-marks-stat-icon.blue {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.exam-marks-stat-icon.green {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.exam-marks-stat-icon.purple {
+  color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.exam-marks-stat-icon.orange {
+  color: #ea580c;
+  background: #fff7ed;
+}
+
+.exam-marks-stat-card span {
+  display: block;
+  color: #6b7280;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.exam-marks-stat-card h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.exam-marks-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.exam-marks-search {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #fff;
+  padding: 0 12px;
+  color: #6b7280;
+}
+
+.exam-marks-search input {
+  width: 100%;
+  height: 40px;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  background: transparent;
+}
+
+.exam-marks-toolbar select {
+  height: 42px;
+  min-width: 145px;
+  padding: 0 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #fff;
+  color: #374151;
+  font-size: 13px;
+  outline: none;
+}
+
+.exam-marks-refresh-btn {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: white;
+  color: #374151;
+  cursor: pointer;
+}
+
+.exam-marks-refresh-btn:hover {
+  background: #f3f4f6;
+}
+
+.exam-marks-table-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.exam-marks-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 19px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.exam-marks-table-heading h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.exam-marks-table-heading span {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.exam-marks-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.exam-marks-table {
+  width: 100%;
+  min-width: 1000px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.exam-marks-table th {
+  padding: 13px 14px;
+  background: #f9fafb;
+  color: #6b7280;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.exam-marks-table td {
+  padding: 14px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.exam-marks-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.exam-marks-table td strong {
+  display: block;
+  color: #1f2937;
+  font-size: 12px;
+}
+
+.exam-marks-table td small {
+  display: block;
+  margin-top: 4px;
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.exam-marks-grade {
+  display: inline-block;
+  min-width: 28px;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.exam-marks-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.exam-marks-actions button {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-action {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.delete-action {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.exam-marks-empty {
+  padding: 35px !important;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.exam-marks-alert {
+  padding: 11px 14px;
+  margin-bottom: 15px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.error-alert {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.success-alert {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.exam-marks-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+  background: rgba(15, 23, 42, 0.55);
+  overflow-y: auto;
+}
+
+.exam-marks-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 23px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+.exam-marks-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.exam-marks-modal-header h3 {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+
+.exam-marks-modal-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.modal-close-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+}
+
+.exam-marks-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.exam-marks-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.exam-marks-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.exam-marks-form-group label {
+  color: #374151;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.exam-marks-form-group input,
+.exam-marks-form-group select,
+.exam-marks-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 10px 11px;
+  outline: none;
+  font-size: 13px;
+  font-family: inherit;
+  background: #fff;
+}
+
+.exam-marks-form-group input:focus,
+.exam-marks-form-group select:focus,
+.exam-marks-form-group textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.exam-marks-form-group textarea {
+  resize: vertical;
+}
+
+.exam-marks-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 23px;
+}
+
+.exam-marks-cancel-btn {
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  color: #374151;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.exam-marks-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1000px) {
+  .exam-marks-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .exam-marks-page {
+    padding: 15px;
+  }
+
+  .exam-marks-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .exam-marks-add-btn {
+    width: 100%;
+  }
+
+  .exam-marks-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .exam-marks-stat-card {
+    padding: 12px;
+    gap: 9px;
+  }
+
+  .exam-marks-stat-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .exam-marks-stat-card h3 {
+    font-size: 18px;
+  }
+
+  .exam-marks-toolbar {
+    align-items: stretch;
+  }
+
+  .exam-marks-search {
+    flex-basis: 100%;
+  }
+
+  .exam-marks-toolbar select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .exam-marks-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exam-marks-form-group.full-width {
+    grid-column: auto;
+  }
+
+  .exam-marks-modal {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  .exam-marks-stats {
+    grid-template-columns: 1fr;
+  }
+}

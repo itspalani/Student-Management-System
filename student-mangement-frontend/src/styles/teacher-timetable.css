@@ -1,0 +1,144 @@
+
+.teacher-timetable-page {
+  width: 100%;
+  padding: 22px;
+  color: #1e293b;
+  font-family: "Inter", sans-serif;
+}
+
+.teacher-timetable-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  gap: 15px;
+}
+
+.teacher-timetable-heading h2 {
+  font-size: 23px;
+  color: #172554;
+  margin-bottom: 7px;
+}
+
+.teacher-timetable-heading p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.teacher-timetable-refresh {
+  padding: 10px 17px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.teacher-timetable-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.teacher-timetable-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 280px;
+  margin-bottom: 22px;
+}
+
+.teacher-timetable-filter label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.teacher-timetable-filter select {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #dbe1ea;
+  border-radius: 7px;
+  background: white;
+  outline: none;
+  font-size: 13px;
+}
+
+.teacher-timetable-filter select:focus {
+  border-color: #2563eb;
+}
+
+.teacher-timetable-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.teacher-timetable-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.teacher-timetable-table th,
+.teacher-timetable-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #edf1f6;
+  font-size: 13px;
+}
+
+.teacher-timetable-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+}
+
+.teacher-timetable-day {
+  display: inline-block;
+  padding: 5px 9px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.teacher-timetable-empty,
+.teacher-timetable-message {
+  text-align: center;
+  color: #94a3b8;
+  padding: 25px;
+  font-size: 13px;
+}
+
+.teacher-timetable-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.teacher-timetable-summary {
+  margin-top: 15px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+@media (max-width: 650px) {
+  .teacher-timetable-page {
+    padding: 14px;
+  }
+
+  .teacher-timetable-card {
+    padding: 14px;
+  }
+
+  .teacher-timetable-heading h2 {
+    font-size: 20px;
+  }
+}

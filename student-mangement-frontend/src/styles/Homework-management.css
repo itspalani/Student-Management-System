@@ -1,0 +1,507 @@
+
+.homework-page {
+  width: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+  color: #1f2937;
+}
+
+.homework-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.homework-header h2 {
+  margin: 0 0 6px;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.homework-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.homework-add-btn,
+.homework-save-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.homework-add-btn:hover,
+.homework-save-btn:hover {
+  background: #1d4ed8;
+}
+
+.homework-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.homework-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.homework-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 9px;
+}
+
+.homework-stat-icon.blue {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.homework-stat-icon.green {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.homework-stat-icon.orange {
+  color: #ea580c;
+  background: #fff7ed;
+}
+
+.homework-stat-icon.purple {
+  color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.homework-stat-card span {
+  display: block;
+  margin-bottom: 5px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.homework-stat-card h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.homework-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.homework-search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 220px;
+  gap: 9px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #fff;
+  color: #6b7280;
+}
+
+.homework-search input {
+  width: 100%;
+  height: 40px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+}
+
+.homework-toolbar select {
+  min-width: 145px;
+  height: 42px;
+  padding: 0 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #fff;
+  color: #374151;
+  font-size: 13px;
+  outline: none;
+}
+
+.homework-refresh-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #fff;
+  color: #374151;
+  cursor: pointer;
+}
+
+.homework-refresh-btn:hover {
+  background: #f3f4f6;
+}
+
+.homework-table-card {
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.homework-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 19px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.homework-table-heading h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.homework-table-heading span {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.homework-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.homework-table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.homework-table th {
+  padding: 13px 14px;
+  background: #f9fafb;
+  color: #6b7280;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.homework-table td {
+  padding: 14px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.homework-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.homework-table td strong {
+  display: block;
+  max-width: 190px;
+  overflow: hidden;
+  color: #1f2937;
+  font-size: 12px;
+  text-overflow: ellipsis;
+}
+
+.homework-table td small {
+  display: block;
+  max-width: 190px;
+  margin-top: 4px;
+  overflow: hidden;
+  color: #9ca3af;
+  font-size: 11px;
+  text-overflow: ellipsis;
+}
+
+.homework-status {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.homework-status.active {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.homework-status.inactive {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.homework-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.homework-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.homework-actions .edit-action {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.homework-actions .delete-action {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.homework-empty {
+  padding: 35px !important;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.homework-alert {
+  padding: 11px 14px;
+  margin-bottom: 15px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.homework-alert.error-alert {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.homework-alert.success-alert {
+  border: 1px solid #a7f3d0;
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.homework-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  padding: 18px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.homework-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 23px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+.homework-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.homework-modal-header h3 {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+
+.homework-modal-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.homework-close-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+}
+
+.homework-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.homework-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.homework-form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.homework-form-group label {
+  color: #374151;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.homework-form-group input,
+.homework-form-group select,
+.homework-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 11px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  background: #fff;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.homework-form-group input:focus,
+.homework-form-group select:focus,
+.homework-form-group textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+.homework-form-group select:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
+
+.homework-form-group textarea {
+  resize: vertical;
+}
+
+.homework-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 23px;
+}
+
+.homework-cancel-btn {
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  color: #374151;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.homework-save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1000px) {
+  .homework-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .homework-page {
+    padding: 15px;
+  }
+
+  .homework-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .homework-add-btn {
+    width: 100%;
+  }
+
+  .homework-stats {
+    gap: 10px;
+  }
+
+  .homework-stat-card {
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .homework-stat-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .homework-stat-card h3 {
+    font-size: 18px;
+  }
+
+  .homework-search {
+    flex-basis: 100%;
+  }
+
+  .homework-toolbar select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .homework-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .homework-form-group.full-width {
+    grid-column: auto;
+  }
+
+  .homework-modal {
+    padding: 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  .homework-stats {
+    grid-template-columns: 1fr;
+  }
+}

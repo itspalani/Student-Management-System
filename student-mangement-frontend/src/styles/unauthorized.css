@@ -1,0 +1,61 @@
+.unauthorized-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #f4f6f9;
+  box-sizing: border-box;
+}
+
+.unauthorized-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.unauthorized-icon {
+  color: #dc2626;
+  margin-bottom: 15px;
+}
+
+.unauthorized-card h1 {
+  margin: 0;
+  color: #dc2626;
+  font-size: 48px;
+}
+
+.unauthorized-card h2 {
+  margin: 10px 0;
+  color: #1f2937;
+  font-size: 22px;
+}
+
+.unauthorized-card p {
+  margin: 15px 0 25px;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.unauthorized-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.unauthorized-button:hover {
+  background: #1d4ed8;
+}

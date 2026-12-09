@@ -1,0 +1,155 @@
+
+.teacher-exam-page {
+  padding: 22px;
+  width: 100%;
+  color: #1e293b;
+  font-family: "Inter", sans-serif;
+}
+
+.teacher-exam-heading {
+  margin-bottom: 22px;
+}
+
+.teacher-exam-heading h2 {
+  font-size: 23px;
+  color: #172554;
+  margin-bottom: 7px;
+}
+
+.teacher-exam-heading p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.teacher-exam-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 22px;
+}
+
+.teacher-exam-card h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #172554;
+}
+
+.teacher-exam-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.teacher-exam-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.teacher-exam-field label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.teacher-exam-field input,
+.teacher-exam-field select {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #dbe1ea;
+  border-radius: 7px;
+  background: #fff;
+  outline: none;
+  font-size: 13px;
+}
+
+.teacher-exam-field input:focus,
+.teacher-exam-field select:focus {
+  border-color: #2563eb;
+}
+
+.teacher-exam-submit {
+  margin-top: 20px;
+  padding: 11px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.teacher-exam-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.teacher-exam-success,
+.teacher-exam-error {
+  padding: 12px;
+  border-radius: 7px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.teacher-exam-success {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.teacher-exam-error {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.teacher-exam-filter {
+  max-width: 350px;
+  margin-bottom: 20px;
+}
+
+.teacher-exam-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.teacher-exam-table {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+}
+
+.teacher-exam-table th,
+.teacher-exam-table td {
+  padding: 13px;
+  text-align: left;
+  border-bottom: 1px solid #edf1f6;
+  font-size: 13px;
+}
+
+.teacher-exam-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+}
+
+.teacher-exam-empty {
+  text-align: center !important;
+  color: #94a3b8;
+  padding: 25px !important;
+}
+
+@media (max-width: 650px) {
+  .teacher-exam-page {
+    padding: 14px;
+  }
+
+  .teacher-exam-card {
+    padding: 15px;
+  }
+
+  .teacher-exam-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
